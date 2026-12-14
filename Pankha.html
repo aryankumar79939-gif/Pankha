@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#eaf3f7">
+    <title>Table Fan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <section class="fan-card" aria-labelledby="title">
+            <header>
+                <span class="eyebrow">DESK BREEZE</span>
+                <h1 id="title">Table Fan</h1>
+                <p>Apni pasand ki hawa chunein</p>
+            </header>
+
+            <div class="fan-stage">
+                <div class="fan" role="img" aria-label="Three-blade table fan">
+                    <div class="fan-head">
+                        <div class="fan-cage">
+                            <div class="rotor">
+                                <span class="blade blade-one"></span>
+                                <span class="blade blade-two"></span>
+                                <span class="blade blade-three"></span>
+                            </div>
+                            <span class="hub"></span>
+                        </div>
+                    </div>
+                    <div class="fan-neck"></div>
+                    <div class="fan-base"><span></span></div>
+                </div>
+            </div>
+
+            <div class="status" id="fanStatus" role="status" aria-live="polite">
+                <span class="status-light"></span>
+                <span>Fan band hai · Normal speed</span>
+            </div>
+
+            <div class="power-controls" aria-label="Fan power">
+                <button id="onButton" class="button button-on" type="button" aria-pressed="false">ON</button>
+                <button id="offButton" class="button button-off" type="button" aria-pressed="true">OFF</button>
+            </div>
+
+            <div class="speed-section">
+                <span class="speed-label">SPEED</span>
+                <div class="speed-controls" aria-label="Fan speed">
+                    <button class="speed-button" type="button" data-speed="slow" aria-pressed="false">Slow</button>
+                    <button class="speed-button selected" type="button" data-speed="normal" aria-pressed="true">Normal</button>
+                    <button class="speed-button" type="button" data-speed="fast" aria-pressed="false">Fast</button>
+                </div>
+            </div>
+
+            <p class="sound-status" id="soundStatus" aria-live="polite">Fan ki awaaz ON karne par chalegi</p>
+        </section>
+    </main>
+    <script src="Pankha.js"></script>
+</body>
+</html>
